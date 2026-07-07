@@ -1,4 +1,4 @@
-In this project I build a pipeline that:
+In this project I built a pipeline that:
 
 Scrapes news articles from URLs
 Cleans and processes text data
